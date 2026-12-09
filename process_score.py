@@ -15,17 +15,16 @@ score = converter.parse("temp.musicxml")
 
 total_measures = len(score.parts[0].getElementsByClass("Measure"))
 print(total_measures)
-start = 0
 
 
 for part in score.parts:
+    start = 0
     counted_measures = 0
     while (counted_measures < total_measures):
         part_name = part.partName
         chunk_size = randint(4, 16)
         measure_end = min(start + chunk_size, total_measures)
         chunk = part.measures(start, measure_end)
-
 
         chunk.write("musicxml", fp="temp.musicxml")
         abc_string = convert_xml2abc(file_to_convert="temp.musicxml")
