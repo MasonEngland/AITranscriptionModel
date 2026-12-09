@@ -11,6 +11,11 @@ USAGE_MSG = "Usage: python convert.py [musicxml | abc | wav | spectrogram]"
 def is_musescore(fname: str) -> bool:
     return fname.endswith(".mscz")
 
+def is_txt(fname):
+    return fname.endswith(".txt")
+
+def is_audio(fname):
+    return fname.endswith(".wav")
 
 def run(job):
     return subprocess.run(job, capture_output=True, text=True, check=True)
@@ -18,7 +23,7 @@ def run(job):
 
 def filter_data(path: str, my_filter: Callable):
     dir = os.getcwd()
-    files = os.listdir(dir + path)
+    files = os.listdir(dir + "/" + path)
     return filter(my_filter, files)
 
 
@@ -29,17 +34,17 @@ if __name__ == "__main__":
 
     match sys.argv[1]:
         case "musicxml":
-            muse_files = filter_data("/data", is_musescore)
+            muse_files = filter_data("scores/", is_musescore)
             program = "process_score.py"
         case "abc":
-            print("Not implemented yet.")
-            sys.exit(1)
+            abc_files = filter_data("ScoresAbc/", is_txt)
+            program = "foo.py"
         case "wav":
             print("Not implemented yet.")
             sys.exit(1)
         case "spectrogram":
-            print("Not implemented yet.")
-            sys.exit(1)
+            audio_files = filter_data("", is_audio)
+            program = "spectrogram.py"
         case _:
             print(USAGE_MSG)
             sys.exit(1)
