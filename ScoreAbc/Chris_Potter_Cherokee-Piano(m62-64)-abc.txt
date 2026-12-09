@@ -1,0 +1,11 @@
+X:1
+T:Chris Potter Cherokee
+T:temp.musicxml
+C:Alec Stoeger
+L:1/8
+M:4/4
+I:linebreak $
+K:C
+V:1 treble nm="Piano" snm="Pno."
+V:1
+"G7" ^fg=fa ^g^f=g=f |"C6" egb^c' _b^f^d^c | def^g =g_eBG |] %3

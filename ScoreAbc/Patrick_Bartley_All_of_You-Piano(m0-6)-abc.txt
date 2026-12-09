@@ -1,0 +1,13 @@
+X:1
+T:Patrick Bartley All of You
+T:temp.musicxml
+C:Alec Stoeger
+L:1/8
+Q:1/4=160
+M:4/4
+I:linebreak $
+K:C
+V:1 treble nm="Piano" snm="Pno."
+V:1
+"Fm6" _A_B- B4 AG- |"Cmaj7" G2 z e _B2 _AB- |"Dm7b5" B3 F F2 F2 |"G7" z8 |$"Fm6" z G_Ac _B z FA | %5
+"Cmaj7" GeBG _BFG_A- | %6

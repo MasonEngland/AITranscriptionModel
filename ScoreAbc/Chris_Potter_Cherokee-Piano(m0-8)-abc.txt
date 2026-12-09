@@ -10,4 +10,4 @@ K:C
 V:1 treble nm="Piano" snm="Pno."
 V:1
 "Cmaj7" G z e z |"C/" c"C/" z"G7#5" G z |"Gm7" _B z a2 |"C7" g e c _B |$"Fmaj7" A2 z2 | G2 E C | %6
-"Bb9" D z E/G/B/d/ | g/f/ z/ c/ z/ G/ F |$"C6" E z A z | %9
+"Bb9" D z E/G/B/d/ | g/f/ z/ c/ z/ G/ F | %8
