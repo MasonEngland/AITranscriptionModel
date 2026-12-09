@@ -1,0 +1,11 @@
+music -> abc
+
+audio -> spectrogram/numpy files
+
+
+need a way to feed it into a model for training, and a way to link the two
+together. Assume the names of the file are the same
+
+current plan:
+csv file with two columns, have the contents of each file in each respective
+column
