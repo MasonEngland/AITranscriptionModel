@@ -9,7 +9,7 @@ if __name__ == "__main__":
 
     # this can change, but for now its gonna have NO input validation at all
     audio_file = sys.argv[1]
-    time_series, sr = librosa.load("./blues packet lick 1.mp3", sr=22050)
+    time_series, sr = librosa.load(audio_file, sr=22050)
     fname = audio_file.strip(".wav")
 
     cqt = np.abs(librosa.cqt(y=time_series, sr=sr))
