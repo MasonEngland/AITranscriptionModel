@@ -17,6 +17,9 @@ def is_txt(fname):
 def is_audio(fname):
     return fname.endswith(".wav")
 
+def is_spec(fname):
+    return fname.endswith(".npy")
+
 def run(job):
     return subprocess.run(job, capture_output=True, text=True, check=True)
 
@@ -36,14 +39,8 @@ if __name__ == "__main__":
         case "musicxml":
             muse_files = filter_data("scores/", is_musescore)
             program = "process_score.py"
-        case "abc":
-            abc_files = filter_data("ScoresAbc/", is_txt)
-            program = "foo.py"
-        case "wav":
-            print("Not implemented yet.")
-            sys.exit(1)
         case "spectrogram":
-            audio_files = filter_data("", is_audio)
+            audio_files = filter_data("spectrograms/", is_audio)
             program = "spectrogram.py"
         case _:
             print(USAGE_MSG)
