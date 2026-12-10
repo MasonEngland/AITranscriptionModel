@@ -20,6 +20,9 @@ def is_audio(fname):
 def is_spec(fname):
     return fname.endswith(".npy")
 
+def is_spec(fname):
+    return fname.endswith(".npy")
+
 def run(job):
     return subprocess.run(job, capture_output=True, text=True, check=True)
 
@@ -40,7 +43,7 @@ if __name__ == "__main__":
             files = filter_data("scores/", is_musescore)
             program = "process_score.py"
         case "spectrogram":
-            files = filter_data("LiveMp3s/", is_audio)
+            audio_files = filter_data("spectrograms/", is_audio)
             program = "spectrogram.py"
         case _:
             print(USAGE_MSG)
