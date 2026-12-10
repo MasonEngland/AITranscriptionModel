@@ -1,6 +1,6 @@
 from convert import filter_data, is_txt, is_spec
 
-abc_filter = filter_data("ScoreAbc/", is_txt)
+abc_filter = filter_data("ScoreAbc_ConcertC/", is_txt)
 abc_list = list(abc_filter)
 abc_list.sort()
 

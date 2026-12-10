@@ -8,7 +8,6 @@ scores
 spectrograms
 ScoreWav
 ScoreAbc_ConcertC
-data
 .venv/
 
 __pycache__
