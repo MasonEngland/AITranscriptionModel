@@ -1,9 +1,11 @@
 from convert import filter_data, is_txt, is_spec
 
-abc_list = filter_data("SpecAbc/", is_txt)
+abc_filter = filter_data("ScoreAbc/", is_txt)
+abc_list = list(abc_filter)
 abc_list.sort()
 
-spectrogram_list = filter_data("spectrograms/", is_spec)
+spectrogram_filter = filter_data("spectrograms/", is_spec)
+spectrogram_list = list(spectrogram_filter)
 spectrogram_list.sort()
 
 output = "abc, npy"
