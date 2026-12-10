@@ -4,7 +4,7 @@ import sys
 
 
 if __name__ == "__main__":
-    if sys.argv != 2:
+    if len(sys.argv) != 2:
         print("Usage: you need to have an argument")
 
     # this can change, but for now its gonna have NO input validation at all
