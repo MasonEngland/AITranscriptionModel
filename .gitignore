@@ -11,3 +11,5 @@ ScoreAbc_ConcertC
 .venv/
 
 __pycache__
+Transcribe\ Model\ Training/tf_env
+Transcribe\ Model\ Training/.ipynb_checkpoints
